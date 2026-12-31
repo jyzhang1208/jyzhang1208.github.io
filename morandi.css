@@ -523,6 +523,13 @@ h1 {
   transition: transform 320ms ease;
 }
 
+#dreamone .pub-media img {
+  aspect-ratio: auto;
+  height: auto;
+  padding: 0;
+  transform: none;
+}
+
 .publication:hover .pub-media img {
   transform: scale(1.035);
 }
